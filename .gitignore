@@ -1,0 +1,4 @@
+authorized_key.json
+*.jar
+data/**/*.csv
+data/**/*.json
